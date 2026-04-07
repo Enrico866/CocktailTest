@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CocktailTest/CocktailTest.csproj" />
+  <Project Path="CocktailUnitTest/CocktailUnitTest.csproj" />
+</Solution>
